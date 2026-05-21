@@ -2,31 +2,12 @@
 
 So if you have a pre-built ISO of WhirlyOS, you can install that to either a virtual machine or install on bare metal.
 
-## How to install 
-
-## Linux:
-
-- A linux distro (any linux distro work)
-- BalenaEtcher or DD command
-
-## Windows:
-
-- Windows 10/11 (or any version. Make sure they are compatible)
-- Rufus, BalenaEtcher, or Win32Imager
-
-## MacOS:
-
-- macOS 10.15 or newer
-- BalenaEtcher
-
-## To install WhirlyOS on Windows:
+## Installing WhirlyOS on Windows
 
 > [!WARNING]
 > Install at your own risk, as improper installation may result in warranty void. The owner of this operating system is not responsible for any damage done to the computer. Make sure in case of emergency to do a clean install of the original operating system.
 
 If you use dual boot, you have to shrink your drive and create a partition with it. Be careful as you may break your device. The creator and WhirlyOS are not responsible for any damage.
-
-On Windows:
 
 1. Download your bootable usb creator from its official website.
 2. Download WhirlyOS official iso disk image from the repository releases
@@ -37,7 +18,7 @@ On Windows:
 7. If Secure Boot is enabled, you may need to disable it. Otherwise, you will have a security violation.
 8. Follow the onscreen instructions to setup WhirlyOS.
 
-On Linux:
+## Installing WhirlyOS on Linux
 
 > You can use Etcher or dd, but it is recommended to use Etcher, because dd is advanced.
 
