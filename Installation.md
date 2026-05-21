@@ -37,8 +37,7 @@ sudo dd if=path/to/your/whirlyOS.iso of=/dev/sdx bs=4M status=progress conv=fsyn
 
 > Note: The disk image name may vary. Also, be careful as your flash drive might be sda or something. Type lsblk to check.
 
-## On Virtualbox:
-
+## Installing WhirlyOS on Virtualbox
 If you don't want to break your own computer, you can create a virtual machine of WhirlyOS as a test bench. Make sure you use the sufficient amout of memory that is enough for both the virtual machine and the host system to use.
 
 Here's how to do it:
