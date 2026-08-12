@@ -6,7 +6,6 @@ So if you have a pre-built ISO of WhirlyOS, you can install that to either a vir
 
 > [!WARNING]
 > Install at your own risk, as improper installation may result in warranty void. The owner of this operating system is not responsible for any damage done to the computer. Make sure in case of emergency to do a clean install of the original operating system.
-
 If you use dual boot, you have to shrink your drive and create a partition with it. Be careful as you may break your device. The creator and WhirlyOS are not responsible for any damage.
 
 1. Download your bootable usb creator from its official website.
@@ -27,7 +26,7 @@ If you use dual boot, you have to shrink your drive and create a partition with 
 3. Follow steps 3 to 4 in the Windows section.
 4. Follow steps 5 to 8.
 
-To write WhirlyOS using the dd command, type this:
+To write WhirlyOS using the dd command, first type lsblk to find the USB, then type this:
 
 ```bash
 
@@ -42,7 +41,7 @@ If you don't want to break your own computer, you can create a virtual machine o
 
 Here's how to do it:
 
-1. If you have Virtualbox preinstalled, just skip this step. But if you don't have it, here's how to do it
+1. If you have Virtualbox preinstalled, just skip this step. But if you don't have it, here's how to do it:
    - **On Windows**: Head to the Virtualbox website, and download the latest version of Virtualbox; afterwards, follow the instructions to install.
    - **On Linux**: You might have to download a package or go to the terminal to install.
 2. Click New, then fill the info for the WhirlyOS virtual machine, then use the ISO of WhirlyOS if you have it already or download it to use.
