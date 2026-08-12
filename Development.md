@@ -53,3 +53,11 @@ sudo ./build-gnome.sh
 For Linux, you can follow the same instructions which are in steps 3-13.
 
 > **Note:** You can build AstraShell, but instead of a Debian disk image, use only an ElementaryOS disk image as it works better with Pantheon. Just follow steps 3-13 with an ElementaryOS ISO.
+
+## **Editing build scripts**
+
+All build scripts are made by AI chatbots such as Google Gemini and some bugs are expected to cause problems during building. Therefore, it is important for developers to debug the scripts and to remove broken packages to ensure no interruptions happen. Scripts should be clean and not messy or else it is hard to edit.
+
+Most common bugs that happen in AI-made WhirlyOS build scripts are the packages. Over time, packages may be replaced by new ones in case they were obsolete. Some packages may be made up, or spelled incorrectly. That is why edits had to be made to ensure no bugs happen.
+
+To edit a build script, fork the WhirlyOS repo, then edit the build script you choose (such as build-gnome.sh). Once you are done, send it over to the main repo.
