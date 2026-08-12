@@ -1,10 +1,10 @@
-## ***Introduction to the Rules:***
+## ***Introduction to the Rules***
 
 If you are a WhirlyOS developer, you must follow follow the strict rules to ensure users are safe.
 
 But why is it? It is because WhirlyOS is meant to be a sort of educational or distraction-free environment and not a show-off distro. Kids can get out of focus because of the wallpaper, and this can get stuck in their brain. That is why for WhirlyOS developers, strict laws are enforced on them to ensure safety.
 
-## ***The Project Laws:***
+## ***The Project Laws***
 
 Here are the laws you must follow:
 
